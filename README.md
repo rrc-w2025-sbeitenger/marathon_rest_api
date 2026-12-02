@@ -19,8 +19,8 @@ The Marathon API is a REST API for storing and retrieving game reference data fo
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/rrc-w2025-sbeitenger/comp_3018_final_project.git
-cd comp_3018_final_project
+git clone https://github.com/rrc-w2025-sbeitenger/marathon_rest_api.git
+cd marathon_rest_api
 ```
 
 2. Install dependencies:
